@@ -1,5 +1,5 @@
-This project requires Python, radiance, and hdrgen.
+This project requires Python 3, Radiance, and HDRGen.
 
-Install radiance from https://www.radiance-online.org/
+Install Radiance from https://www.radiance-online.org/
 
-Install hdrgen from http: http://anyhere.com/
+Install HDRGen from http: http://anyhere.com/
