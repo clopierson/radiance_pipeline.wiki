@@ -51,4 +51,10 @@ path_logs               Path for log files
 
 ### Messages
 
-You can get message updates wtih `radiance_pipeline.radiance_pipeline.radiance_pipeline_get_percent()`, `radiance_pipeline.radiance_pipeline.radiance_pipeline_get_status_text()`, and `radiance_pipeline.radiance_pipeline.radiance_pipeline_get_finished()`. There will only be useful if you have the pipeline running on a separate thread, of course.
+You can get message updates with 
+
+`radiance_pipeline.radiance_pipeline.radiance_pipeline_get_percent()`, 
+`radiance_pipeline.radiance_pipeline.radiance_pipeline_get_status_text()`, and 
+`radiance_pipeline.radiance_pipeline.radiance_pipeline_get_finished()`.
+
+These will only be useful if you have the pipeline running on a separate thread, of course.
