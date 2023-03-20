@@ -6,6 +6,8 @@ It was designed to be used with the HDR Calibration tool. If you are looking for
 
 # Usage
 
+Run with `radiance_pipeline.radiance_pipeline.radiance_pipeline`
+
 ## Installation
 
 See the Install section
@@ -43,4 +45,10 @@ path_logs               Path for log files
 
 ## Output
 
-Final output is `output10.hdr`.
+### Final file
+
+`<path_temp>/output10.hdr`
+
+### Messages
+
+You can get message updates wtih `radiance_pipeline.radiance_pipeline.radiance_pipeline_get_percent()`, `radiance_pipeline.radiance_pipeline.radiance_pipeline_get_status_text()`, and `radiance_pipeline.radiance_pipeline.radiance_pipeline_get_finished()`. There will only be useful if you have the pipeline running on a separate thread, of course.
