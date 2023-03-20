@@ -42,3 +42,5 @@ path_logs               Path for log files
 ```
 
 ## Output
+
+Final output is `output10.hdr`.
