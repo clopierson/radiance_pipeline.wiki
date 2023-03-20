@@ -2,6 +2,8 @@
 
 The radiance pipeline is a tool that intakes LDR images and calibration data, and outputs a calibrated HDR image.
 
+It was designed to be used with the HDR Calibration tool. If you are looking for the user interface, please visit that page: [https://github.com/XiangyuLijoey/HDRICalibrationTool](https://github.com/XiangyuLijoey/HDRICalibrationTool)
+
 # Usage
 
 ## Installation
