@@ -58,3 +58,7 @@ You can get message updates with
 `radiance_pipeline.radiance_pipeline.radiance_pipeline_get_finished()`.
 
 These will only be useful if you have the pipeline running on a separate thread, of course.
+
+# User stories
+
+"I want to be able to generate HDR images with an automated approach, allowing me to not have to intervene after the process has started."
