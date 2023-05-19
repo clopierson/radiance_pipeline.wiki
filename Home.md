@@ -6,7 +6,7 @@ It was designed to be used with the HDR Calibration tool. If you are looking for
 
 # Usage
 
-Run with `radiance_pipeline.radiance_pipeline.radiance_pipeline`
+Run with `radiance_pipeline.radiance_pipeline.radiance_pipeline()`
 
 ## Installation
 
